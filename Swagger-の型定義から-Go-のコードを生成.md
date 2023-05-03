@@ -1,5 +1,3 @@
-# Swagger の型定義から Go のコードを生成
-
 ```
 swagger generate server -A アプリ名 -f  path/swagger.yml -m modelの場所 -t 出力先
 ```
